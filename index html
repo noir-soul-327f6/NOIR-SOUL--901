@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>NOIR SOUL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#050505;--bg2:#101010;--fg:#fff;--g:#A3E635;--e:#22C55E;--mu:#A1A1AA;--gl:rgba(255,255,255,.06);--bd:rgba(255,255,255,.1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#050505}}
+*{box-sizing:border-box;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif;min-height:100%;overflow-x:hidden}
+::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-thumb{background:#2a2a2a;border-radius:9px}
+.amb{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.amb i{position:absolute;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.18;background:radial-gradient(circle,var(--g),transparent 65%);animation:drift 26s ease-in-out infinite alternate}
+.amb i:nth-child(2){background:radial-gradient(circle,var(--e),transparent 65%);right:-20vmax;bottom:-20vmax;animation-duration:34s;opacity:.12}
+.amb b{position:absolute;top:-10%;left:30%;width:6vmax;height:130%;background:linear-gradient(var(--g),transparent);opacity:.06;transform:rotate(20deg);filter:blur(20px);animation:beam 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(25vw,18vh) scale(1.2)}}@keyframes beam{to{transform:rotate(32deg) translateX(30vw)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.logo{font-weight:800;letter-spacing:.18em;font-size:18px;cursor:pointer}.logo span{color:var(--g)}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;display:flex;align-items:center;gap:22px;padding:12px 4vw;background:rgba(5,5,5,.55);backdrop-filter:blur(16px);border-bottom:1px solid var(--bd)}
+nav.top{display:flex;gap:2px}nav.top a,.pm a{color:#ddd;text-decoration:none;padding:6px 11px;border-radius:99px;font-size:14px;cursor:pointer;transition:.25s}
+nav.top a:hover{color:#fff;background:var(--gl)}nav.top a.on{color:var(--g);box-shadow:0 0 14px rgba(163,230,53,.3);background:rgba(163,230,53,.08)}
+.act{display:flex;gap:8px;position:relative;align-items:center;flex:none}
+.sbar{flex:1;min-width:0;max-width:640px;margin-left:auto;display:flex;align-items:center;gap:10px;height:40px;padding:0 16px;border-radius:99px;background:var(--gl);border:1px solid var(--bd);color:var(--mu);font-size:14px;cursor:pointer;text-align:left;white-space:nowrap;overflow:hidden;transition:.25s}
+.sbar:hover{border-color:var(--g);box-shadow:0 0 16px rgba(163,230,53,.2);color:#fff}.sbar span{color:var(--g);font-size:17px}
+.avt{width:40px;height:40px;border-radius:50%;padding:2px;border:0;cursor:pointer;flex:none;background:linear-gradient(135deg,var(--g),var(--e) 55%,#fff)}
+.avt>span{width:100%;height:100%;border-radius:50%;background:#181818;display:grid;place-items:center;font-weight:700;color:#fff;font-size:15px}
+.ib{background:var(--gl);border:1px solid var(--bd);color:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;font-size:16px;position:relative}
+.ib:hover{border-color:var(--g)}.dot{position:absolute;top:6px;right:7px;width:8px;height:8px;border-radius:50%;background:var(--g)}
+.pm,.np{position:absolute;right:0;top:46px;width:280px;background:rgba(16,16,16,.96);backdrop-filter:blur(18px);border:1px solid var(--bd);border-radius:16px;padding:8px;display:none}
+.pm.open,.np.open{display:block}.pm a{display:block;border-radius:10px}.pm a:hover{background:var(--gl);color:var(--g)}
+.np .n{padding:10px;border-radius:10px;font-size:13px;cursor:pointer}.np .n.u{background:rgba(163,230,53,.07)}.np small{color:var(--mu)}
+main{padding:84px 4vw 100px;max-width:1500px;margin:auto;animation:in .5s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+h1.pt{font-size:26px;margin-bottom:16px}h2{font-size:19px;margin:26px 0 12px}
+.hero{position:relative;border-radius:24px;overflow:hidden;min-height:62vh;display:flex;align-items:flex-end;padding:5vw;border:1px solid var(--bd);margin-top:-6px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050505 5%,rgba(5,5,5,.2) 70%)}
+.hero>div{position:relative;z-index:2;max-width:620px;animation:in .9s}.hero h1{font-size:clamp(34px,7vw,72px);line-height:1.02;letter-spacing:-.02em}
+.hero p{color:#ddd;margin:12px 0 18px}.tag{display:inline-block;font-size:11px;letter-spacing:.2em;color:var(--g);margin-bottom:8px}
+.btn{border:1px solid var(--bd);background:var(--gl);color:#fff;padding:10px 18px;border-radius:99px;font-weight:600;cursor:pointer;margin:0 6px 6px 0;font-size:14px}
+.btn.p{background:var(--g);color:#050505;border-color:var(--g);box-shadow:0 0 22px rgba(163,230,53,.35)}.btn:hover{border-color:var(--g)}
+.row{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x proximity}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{flex:0 0 160px;scroll-snap-align:start;background:var(--bg2);border:1px solid var(--bd);border-radius:14px;overflow:hidden;transition:.3s;position:relative}
+.grid .card{flex:auto}.card:hover{transform:translateY(-4px) scale(1.03);border-color:var(--g);box-shadow:0 0 24px rgba(163,230,53,.22)}
+.poster{aspect-ratio:2/3;position:relative;cursor:pointer;display:flex;align-items:flex-end;padding:10px;font-weight:800;font-size:18px;line-height:1.1}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent 60%)}.poster span{position:relative;z-index:1}
+.ci{padding:8px 10px;font-size:12px;color:var(--mu)}.ci b{display:block;color:#fff;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ca{display:flex;gap:6px;margin-top:6px}.ca button{flex:1;font-size:11px;padding:6px;border-radius:8px;border:1px solid var(--bd);background:var(--gl);color:#fff;cursor:pointer}.ca button:first-child{background:var(--g);color:#050505;border:0;font-weight:700}
+.det{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start}.det .poster{border-radius:16px;font-size:24px}
+.meta span{display:inline-block;border:1px solid var(--bd);padding:2px 10px;border-radius:99px;margin:0 6px 6px 0;font-size:12px;color:#ddd}
+.cat{border-radius:18px;padding:30px 16px;font-weight:800;font-size:18px;cursor:pointer;border:1px solid var(--bd);transition:.3s}.cat:hover{border-color:var(--g);box-shadow:0 0 22px rgba(163,230,53,.25);transform:translateY(-3px)}
+.bot{display:none;position:fixed;left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:30;background:rgba(10,10,10,.8);backdrop-filter:blur(20px);border:1px solid var(--bd);border-radius:24px;padding:6px}
+.bot a{flex:1;text-align:center;color:#fff;font-size:10px;padding:8px 0;border-radius:16px;cursor:pointer;min-height:48px;transition:.3s}.bot a em{display:block;font-style:normal;font-size:18px}
+.bot a.on{color:var(--g);background:rgba(163,230,53,.1)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(5,5,5,.96);backdrop-filter:blur(20px);padding:calc(20px + env(safe-area-inset-top,0px)) 6vw 40px;overflow:auto;display:none}.ov.open{display:block;animation:in .3s}
+.ov a{display:block;padding:13px 4px;border-bottom:1px solid var(--bd);font-size:17px;cursor:pointer}.ov a:hover{color:var(--g)}
+input,select{background:var(--gl);border:1px solid var(--bd);color:#fff;padding:12px 14px;border-radius:12px;font-size:15px;width:100%;margin-bottom:10px}input:focus{outline:0;border-color:var(--g)}
+select option{background:#101010}
+.chips span{display:inline-block;padding:5px 12px;border:1px solid var(--bd);border-radius:99px;margin:0 6px 6px 0;font-size:13px;cursor:pointer}.chips span:hover{border-color:var(--g);color:var(--g)}
+.form{max-width:380px;margin:40px auto;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:24px}
+.pl video{width:100%;background:#000;border-radius:16px;max-height:72vh;border:1px solid var(--bd)}.ctr{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}.ctr select{width:auto;margin:0;padding:8px}
+.warn{background:rgba(163,230,53,.08);border:1px solid rgba(163,230,53,.3);padding:10px 14px;border-radius:12px;font-size:13px;color:#ddd;margin:10px 0}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--g);color:#050505;padding:10px 18px;border-radius:99px;font-weight:700;z-index:99;font-size:13px}
+.tg{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd)}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:30px 4vw 10px}
+@media(max-width:860px){nav.top{display:none}header{gap:10px}.logo{letter-spacing:.06em;font-size:15px}.sbar{padding:0 12px;font-size:13px;max-width:none}.bot{display:flex}header{padding:10px 4vw}.det{grid-template-columns:1fr}.det .poster{max-width:200px}.hero{min-height:56vh}main{padding-top:76px}}
+</style></head><body>
+<div class="amb"><i></i><i></i><b></b></div>
+<header><div class="logo" onclick="go('home')">NOIR <span>SOUL</span></div><nav class="top" id="tn"></nav>
+<button class="sbar" aria-label="Search" onclick="openSearch()"><span>⌕</span> Search movies, series, actors…</button>
+<div class="act">
+<button class="ib" aria-label="Notifications" onclick="tog('np')">🔔<i class="dot" id="nd"></i></button>
+<button class="avt" aria-label="Profile" onclick="tog('pm')" id="av"></button>
+<div class="np" id="np"></div><div class="pm" id="pm"></div></div></header>
+<main id="app"></main>
+<div class="bot" id="bn"></div>
+<div class="ov" id="more"></div><div class="ov" id="srch"></div>
+<script>
+const $=s=>document.querySelector(s);
+const S={get(k,d){try{return JSON.parse(localStorage.getItem('ns_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('ns_'+k,JSON.stringify(v))}catch(e){}}};
+const G=['Action','Adventure','Comedy','Horror','Romance','Thriller','Science Fiction','Fantasy','Documentary','Animation','Crime','Drama','Mystery','Sports'];
+const raw=[['Midnight Protocol',2025,'Thriller',8.6,'movie','English','Ava Lindqvist','Mara Voss, Dev Anand','#0f3d1e','#a3e635'],['Neon Orchard',2024,'Science Fiction',8.2,'movie','English','Tomas Reyes','Ilya Chen, Rue Park','#06281a','#22c55e'],['Ashes of Verona',2023,'Romance',7.9,'movie','Italian','Giulia Bianchi','Luca Ferri, Sofia Rossi','#2b2b0a','#a3e635'],['The Quiet Heist',2025,'Crime',8.4,'series','English','Nora Whitfield','Sam Okoye, Leah Marsh','#101010','#22c55e'],['Echo Vale',2022,'Mystery',8.0,'series','English','R. Castellan','Jon Hale, Iris Moon','#0b2a2a','#a3e635'],['Iron Tide',2024,'Action',7.7,'movie','English','Kenji Mori','Rex Dorn, Yui Sato','#1c1c1c','#a3e635'],['Lanterns',2021,'Fantasy',8.1,'movie','English','Elin Vasa','Pia Noor, Tarn Ede','#0a2f12','#22c55e'],['Last Whistle',2023,'Sports',7.5,'movie','English','Marcus Bell','Dre Holt, Cal Finn','#143014','#a3e635'],['Paper Moons',2024,'Animation',8.3,'movie','English','Hana Ito','Voices: Bo Lee, Mia Tran','#12381a','#d9f99d'],['Hollow Signal',2025,'Horror',7.4,'series','English','Vera Lund','Kit Roan, Ode Ash','#0a0a0a','#22c55e'],['Salt & Sage',2022,'Comedy',7.6,'movie','Spanish','Pablo Ortiz','Ines Vega, Raul Mena','#2a3a0a','#a3e635'],['The Long Meridian',2023,'Documentary',8.5,'movie','English','Dana Okafor','Documentary','#0b1f12','#22c55e'],['Cinder Kings',2025,'Drama',8.8,'series','English','A. Moreau','Elio Dane, Sade Rue','#1a1a1a','#a3e635'],['Wild Frontier',2021,'Adventure',7.8,'movie','English','Jo Kincaid','Bree Tal, Hugh Ames','#223a10','#22c55e'],['Static Hearts',2024,'Romance',7.3,'series','English','Lia Marchetti','Cole Wren, Ana Pike','#10301c','#a3e635'],['Zero Hour Club',2025,'Thriller',8.0,'series','English','Ivo Brandt','Tess Ward, Omar Fell','#0d0d0d','#a3e635']];
+const D=raw.map((r,i)=>({id:i,t:r[0],y:r[1],g:r[2],r:r[3],type:r[4],lang:r[5],dir:r[6],cast:r[7],c1:r[8],c2:r[9],d:'Demo synopsis for '+r[0]+': a '+r[2].toLowerCase()+' story that pulls you into its world. Placeholder catalogue entry for the NOIR SOUL demo.'}));
+const SRC='https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4';
+let user=S.get('user',null),list=S.get('list',[]),likes=S.get('likes',[]),hist=S.get('hist',[]),prog=S.get('prog',{}),
+notes=S.get('notes',[{id:1,t:'New release: Midnight Protocol is here',a:'2h ago',u:1},{id:2,t:'New episode of Cinder Kings',a:'1d ago',u:1},{id:3,t:'Welcome to NOIR SOUL — free for everyone',a:'3d ago',u:1}]),
+set=S.get('set',{quality:'Auto',subs:'Off',lang:'English',notif:true,speed:1}),recent=S.get('recent',[]);
+const by=id=>D[id];const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),1800)};
+const bg=d=>`background:linear-gradient(150deg,${d.c1},#050505 90%),radial-gradient(circle at 70% 20%,${d.c2},transparent)`;
+const pbg=d=>`background:radial-gradient(circle at 75% 15%,${d.c2}66,transparent 55%),linear-gradient(160deg,${d.c1},#050505)`;
+function go(h){location.hash=h;closeAll()}function closeAll(){['np','pm'].forEach(i=>$('#'+i).classList.remove('open'));$('#more').classList.remove('open');$('#srch').classList.remove('open')}
+function tog(i){const o=$('#'+i).classList.contains('open');closeAll();if(!o)$('#'+i).classList.add('open')}
+function toggleList(id){const i=list.indexOf(id);i<0?(list.push(id),toast('Added to My List')):(list.splice(i,1),toast('Removed from My List'));S.set('list',list);route()}
+function toggleLike(id){const i=likes.indexOf(id);i<0?likes.push(id):likes.splice(i,1);S.set('likes',likes);route()}
+function card(d){return `<div class="card"><div class="poster" style="${pbg(d)}" onclick="go('title-${d.id}')"><span>${d.t}</span></div><div class="ci"><b>${d.t}</b>${d.y} · ${d.g} · ★${d.r}<div class="ca"><button onclick="go('watch-${d.id}')">▶ Watch</button><button onclick="toggleList(${d.id})">${list.includes(d.id)?'✓ Listed':'+ List'}</button></div></div></div>`}
+const row=(t,a)=>a.length?`<h2>${t}</h2><div class="row">${a.map(card).join('')}</div>`:'';
+const grid=a=>a.length?`<div class="grid">${a.map(card).join('')}</div>`:`<div class="warn">Nothing here yet — start watching or saving titles and they’ll show up.</div>`;
+const COL={trending:['Trending Now',()=>[...D].sort((a,b)=>b.r-a.r).slice(0,10)],recent:['Recently Added',()=>[...D].sort((a,b)=>b.y-a.y)],top:['Top Rated',()=>[...D].sort((a,b)=>b.r-a.r)],popmovies:['Popular Movies',()=>D.filter(d=>d.type=='movie')],popseries:['Popular Series',()=>D.filter(d=>d.type=='series')],history:['Watch History',()=>hist.map(by)],recentwatched:['Recently Watched',()=>hist.slice(0,10).map(by)],continue:['Continue Watching',()=>Object.keys(prog).filter(k=>prog[k]>5).map(k=>by(+k))],liked:['Liked Streams',()=>likes.map(by)],tv:['TV Shows',()=>D.filter(d=>d.type=='series')]};
+const NAV=[['home','Home'],['movies','Movies'],['series','Web Series'],['tv','TV Shows'],['live','Live Streams'],['categories','Categories']];
+const BN=[['home','⌂','Home'],['movies','▦','Movies'],['series','▤','Web Series'],['categories','◫','Categories'],['mylist','♡','My List'],['more','☰','More']];
+const MORE=[['tv','TV Shows'],['live','Live Streams'],['trending','Trending Now'],['recent','Recently Added'],['top','Top Rated'],['popmovies','Popular Movies'],['popseries','Popular Series'],['history','Watch History'],['recentwatched','Recently Watched'],['continue','Continue Watching'],['liked','Liked Streams'],['settings','Settings'],['help','Help & Support'],['about','About NOIR SOUL']];
+function shell(){const h=(location.hash||'#home').slice(1),base=h.split('-')[0];
+$('#tn').innerHTML=NAV.map(n=>`<a class="${base==n[0]?'on':''}" onclick="go('${n[0]}')">${n[1]}</a>`).join('');
+$('#bn').innerHTML=BN.map(n=>`<a class="${base==n[0]?'on':''}" onclick="${n[0]=='more'?'openMore()':`go('${n[0]}')`}"><em>${n[1]}</em>${n[2]}</a>`).join('');
+$('#pm').innerHTML=user?['<a onclick="go(\'profile\')">My Profile</a>','<a onclick="go(\'profile\')">My Dashboard</a>','<a onclick="go(\'settings\')">Account Settings</a>','<a onclick="go(\'history\')">Watch History</a>','<a onclick="go(\'mylist\')">My Watchlist</a>','<a onclick="go(\'help\')">Help & Support</a>','<a onclick="logout()">Logout</a>'].join(''):'<a onclick="go(\'login\')">Login</a><a onclick="go(\'signup\')">Sign Up</a><a onclick="go(\'help\')">Help & Support</a>';
+$('#av').innerHTML=user?`<span>${user.name[0].toUpperCase()}</span>`:'<span><svg width="20" height="20" viewBox="0 0 24 24" fill="#A1A1AA"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-4.5 4-7 9-7s9 2.5 9 7z"/></svg></span>';
+$('#np').innerHTML=`<div style="display:flex;justify-content:space-between;padding:6px 10px"><b>Notifications</b><span style="font-size:12px;color:var(--g);cursor:pointer" onclick="markRead()">Mark read</span> <span style="font-size:12px;color:var(--mu);cursor:pointer" onclick="clearN()">Clear</span></div>`+(notes.length?notes.map(n=>`<div class="n ${n.u?'u':''}">${n.t}<br><small>${n.a}</small></div>`).join(''):'<div class="n"><small>You’re all caught up.</small></div>');
+$('#nd').style.display=notes.some(n=>n.u)?'block':'none'}
+function markRead(){notes.forEach(n=>n.u=0);S.set('notes',notes);shell();$('#np').classList.add('open')}
+function clearN(){notes=[];S.set('notes',notes);shell();$('#np').classList.add('open')}
+function openMore(){$('#more').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><div class="logo">NOIR <span>SOUL</span></div><button class="ib" onclick="closeAll()">✕</button></div><div style="margin-top:14px">${MORE.map(m=>`<a onclick="go('${m[0]}')">${m[1]}</a>`).join('')}</div>`;$('#more').classList.add('open')}
+function openSearch(){closeAll();const o=$('#srch');o.innerHTML=`<div style="display:flex;gap:10px"><input id="q" placeholder="Search title, actor, director, genre, language, year" oninput="doSearch()" autocomplete="off"><button class="ib" style="flex:none" onclick="closeAll()">✕</button></div><div style="display:flex;gap:8px"><select id="f" onchange="doSearch()"><option value="">All types</option><option value="movie">Movies</option><option value="series">Series</option></select><select id="s" onchange="doSearch()"><option value="">Sort: Relevance</option><option value="r">Rating</option><option value="y">Newest</option></select></div><div id="sr"></div>`;o.classList.add('open');doSearch();$('#q').focus()}
+function doSearch(){const q=$('#q').value.trim().toLowerCase(),f=$('#f').value,s=$('#s').value,out=$('#sr');
+if(!q){out.innerHTML=`<h2>Trending searches</h2><div class="chips">${['Thriller','Cinder Kings','Italian','2025','Animation'].map(c=>`<span onclick="$('#q').value='${c}';doSearch()">${c}</span>`).join('')}</div>`+(recent.length?`<h2>Recent searches</h2><div class="chips">${recent.map(c=>`<span onclick="$('#q').value='${c.replace(/'/g,'')}';doSearch()">${c}</span>`).join('')}</div>`:'');return}
+let r=D.filter(d=>(!f||d.type==f)&&[d.t,d.g,d.lang,d.dir,d.cast,d.y].join(' ').toLowerCase().includes(q));if(s)r.sort((a,b)=>b[s]-a[s]);
+recent=[q,...recent.filter(x=>x!=q)].slice(0,6);S.set('recent',recent);
+out.innerHTML=r.length?`<h2>${r.length} result${r.length>1?'s':''}</h2>`+grid(r):`<div class="warn" style="margin-top:20px">No matches for “${q.replace(/[<>&]/g,'')}”. Try a genre, actor or year.</div>`}
+function logout(){user=null;S.set('user',null);toast('Logged out');go('home')}
+function authForm(m){return `<div class="form"><h1 class="pt">${m=='login'?'Welcome back':'Join NOIR SOUL'}</h1><div class="warn">Demo mode: accounts are stored only in this browser. Connect Firebase or Supabase for real authentication.</div>${m=='signup'?'<input id="un" placeholder="Username">':''}<input id="em" type="email" placeholder="Email"><input id="pw" type="password" placeholder="Password (min 6)"><button class="btn p" style="width:100%" onclick="auth('${m}')">${m=='login'?'Login':'Create free account'}</button></div>`}
+function auth(m){const e=$('#em').value.trim(),p=$('#pw').value,n=m=='signup'?$('#un').value.trim():e.split('@')[0];
+if(!/^\S+@\S+\.\S+$/.test(e))return toast('Enter a valid email');if(p.length<6)return toast('Password must be 6+ characters');if(m=='signup'&&!n)return toast('Choose a username');
+user={name:n,email:e};S.set('user',user);toast('Signed in (demo)');go('home')}
+function player(id){const d=by(id),p=prog[id]||0,sp=set.speed||1;
+return `<div class="pl"><h1 class="pt">${d.t}</h1><video id="v" controls playsinline preload="metadata"></video>
+<div class="warn" id="vm">Demo clip: a public-domain sample, not the full title. Only qualities from the loaded source are offered.</div>
+<div class="ctr"><select id="sp" onchange="spd(this.value)">${[.5,1,1.25,1.5,2].map(x=>`<option ${x==sp?'selected':''} value="${x}">${x}x</option>`).join('')}</select>
+<select id="ql" onchange="toast('Only Auto is available from this source')"><option>Auto</option></select>
+<select disabled><option>Subtitles: none available</option></select>
+<button class="btn" onclick="pip()">PiP</button><button class="btn" onclick="go('watch-${(id+D.length-1)%D.length}')">⏮ Prev</button><button class="btn" onclick="go('watch-${(id+1)%D.length}')">Next ⏭</button><button class="btn" onclick="go('title-${id}')">Details</button></div>
+<small style="color:var(--mu)">Shortcuts: Space play · ←/→ seek 5s · F fullscreen · M mute</small></div>`}
+function initPlayer(id){const v=$('#v');if(!v)return;v.src=SRC;v.playbackRate=set.speed||1;
+v.onloadedmetadata=()=>{if(prog[id]>5&&prog[id]<v.duration-5)v.currentTime=prog[id]};
+v.ontimeupdate=()=>{if(Math.floor(v.currentTime)%3==0){prog[id]=v.currentTime;S.set('prog',prog)}};
+v.onplay=()=>{hist=[id,...hist.filter(x=>x!=id)];S.set('hist',hist)};
+v.onerror=()=>{$('#vm').innerHTML='Video could not load. This preview blocks external media or you are offline. Host a licensed file and set <code>SRC</code> to play it.'}}
+function spd(x){const v=$('#v');v.playbackRate=+x;set.speed=+x;S.set('set',set)}
+function pip(){const v=$('#v');document.pictureInPictureEnabled?(document.pictureInPictureElement?document.exitPictureInPicture():v.requestPictureInPicture().catch(()=>toast('PiP unavailable'))):toast('PiP not supported')}
+document.addEventListener('keydown',e=>{const v=$('#v');if(!v||/INPUT|SELECT/.test(e.target.tagName))return;
+if(e.code=='Space'){e.preventDefault();v.paused?v.play():v.pause()}else if(e.key=='ArrowRight')v.currentTime+=5;else if(e.key=='ArrowLeft')v.currentTime-=5;else if(e.key=='f')v.requestFullscreen&&v.requestFullscreen();else if(e.key=='m')v.muted=!v.muted});
+function details(d){const sim=D.filter(x=>x.g==d.g&&x.id!=d.id||x.type==d.type&&x.id!=d.id).slice(0,8);
+const eps=d.type=='series'?`<h2>Season 1</h2>`+[1,2,3,4,5].map(n=>`<div class="tg"><div><b>E${n} · Episode ${n}</b><br><small style="color:var(--mu)">Demo episode description for ${d.t}.</small></div><button class="btn" onclick="go('watch-${d.id}')">▶</button></div>`).join(''):'';
+return `<div class="det"><div class="poster" style="${pbg(d)}"><span>${d.t}</span></div><div><span class="tag">${d.type.toUpperCase()} · DEMO ENTRY</span><h1 style="font-size:clamp(30px,5vw,52px)">${d.t}</h1><div class="meta" style="margin:10px 0"><span>${d.y}</span><span>${d.g}</span><span>★ ${d.r}</span><span>${d.lang}</span><span>${d.type=='movie'?'1h 52m':'1 season'}</span></div><p style="color:#ddd;max-width:640px">${d.d}</p><p style="margin:12px 0;color:var(--mu)">Director: <span style="color:#fff">${d.dir}</span><br>Cast: <span style="color:#fff">${d.cast}</span></p><button class="btn p" onclick="go('watch-${d.id}')">▶ Play</button><button class="btn" onclick="toggleLike(${d.id})">${likes.includes(d.id)?'♥ Liked':'♡ Like'}</button><button class="btn" onclick="toggleList(${d.id})">${list.includes(d.id)?'✓ In My List':'+ My List'}</button></div></div>${eps}${row('Similar',sim)}`}
+function settingsPage(){const t=(k,l)=>`<div class="tg"><span>${l}</span><input type="checkbox" style="width:auto;margin:0" ${set[k]?'checked':''} onchange="set['${k}']=this.checked;S.set('set',set);toast('Saved')"></div>`;
+const sel=(k,l,o)=>`<div class="tg"><span>${l}</span><select style="width:auto;margin:0" onchange="set['${k}']=this.value;S.set('set',set);toast('Saved')">${o.map(x=>`<option ${set[k]==x?'selected':''}>${x}</option>`).join('')}</select></div>`;
+return `<h1 class="pt">Settings</h1>${sel('lang','Language',['English','Spanish','Italian'])}${sel('subs','Subtitles',['Off','English','Spanish'])}${sel('quality','Playback quality',['Auto','360p','480p','720p'])}${t('notif','Notification preferences')}<div class="tg"><span>Clear watch history</span><button class="btn" onclick="hist=[];prog={};S.set('hist',hist);S.set('prog',prog);toast('History cleared')">Clear</button></div><div class="warn">Preferences are saved in this browser (demo mode). Quality options only apply when the source offers them.</div>`}
+function route(){shell();const h=(location.hash||'#home').slice(1),[b,a]=h.split('-'),el=$('#app');window.scrollTo(0,0);let html='';
+const page=(t,l)=>`<h1 class="pt">${t}</h1>${grid(l)}`;
+if(b=='home'){const f=D[0];html=`<section class="hero" style="${bg(f)},radial-gradient(circle at 80% 20%,${f.c2}55,transparent 50%)"><div><span class="tag">FEATURED · DEMO</span><h1>${f.t}</h1><p>${f.d}</p><button class="btn p" onclick="go('watch-0')">▶ Play Now</button><button class="btn" onclick="go('title-0')">More Information</button><button class="btn" onclick="toggleList(0)">${list.includes(0)?'✓ In My List':'+ My List'}</button></div></section>`+
+row('Trending Now',COL.trending[1]())+row('Continue Watching',COL.continue[1]())+row('Most Popular',[...D].reverse())+row('Recently Added',COL.recent[1]())+row('Recommended For You',D.filter((d,i)=>i%2))+row('Top Rated',COL.top[1]().slice(0,8))+['Action','Science Fiction','Comedy','Thriller','Romance'].map(g=>row(g,D.filter(d=>d.g==g))).join('')+row('Popular Web Series',COL.popseries[1]())+row('Most Liked Streams',likes.length?likes.map(by):D.slice(3,9))}
+else if(b=='movies')html=page('Movies',D.filter(d=>d.type=='movie'));
+else if(b=='series')html=page('Web Series',D.filter(d=>d.type=='series'));
+else if(b=='live')html=`<h1 class="pt">Live Streams</h1><div class="warn">No live channels are connected. Live streaming needs a licensed HLS source; none is configured in this demo.</div>`;
+else if(b=='categories')html=`<h1 class="pt">Categories</h1><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr))">${G.map((g,i)=>`<div class="cat" style="background:linear-gradient(140deg,${D[i%D.length].c1},#101010)" onclick="go('cat-${g}')">${g}</div>`).join('')}</div>`;
+else if(b=='cat'){const g=decodeURIComponent(h.slice(4));html=page(g,D.filter(d=>d.g==g))}
+else if(b=='mylist')html=page('My List',list.map(by));
+else if(COL[b])html=page(COL[b][0],COL[b][1]());
+else if(b=='title')html=details(by(+a));
+else if(b=='watch'){html=player(+a)}
+else if(b=='login'||b=='signup')html=authForm(b);
+else if(b=='settings')html=settingsPage();
+else if(b=='profile')html=user?`<h1 class="pt">Dashboard</h1><div class="tg"><div><b>${user.name}</b><br><small style="color:var(--mu)">${user.email}</small></div><button class="btn" onclick="logout()">Logout</button></div>${row('Continue Watching',COL.continue[1]())}${row('Recently Watched',COL.recentwatched[1]())}${row('Liked Streams',likes.map(by))}${row('My Watchlist',list.map(by))}`:authForm('login');
+else if(b=='help')html=`<h1 class="pt">Help & Support</h1><p style="color:#ddd;max-width:600px">NOIR SOUL is a free demo platform. All titles are placeholders. Playback uses a public-domain sample clip only.</p>`;
+else if(b=='about')html=`<h1 class="pt">About NOIR SOUL</h1><p style="color:#ddd;max-width:600px">Enter the world of cinema. Free, no subscriptions, no paywalls. This build is a demo catalogue using local browser storage.</p>`;
+else html=`<h1 class="pt">Not found</h1><button class="btn p" onclick="go('home')">Back home</button>`;
+el.innerHTML=html+`<footer>NOIR SOUL · ENTER THE WORLD OF CINEMA. · Demo content, free forever</footer>`;if(b=='watch')initPlayer(+a)}
+addEventListener('hashchange',()=>{closeAll();route()});document.addEventListener('click',e=>{if(!e.target.closest('.act'))['np','pm'].forEach(i=>$('#'+i).classList.remove('open'))});route();
+</script></body></html>
